@@ -1,6 +1,5 @@
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
-import java.math.BigInteger;
 
 public class Main {
 
@@ -8,16 +7,12 @@ public class Main {
 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 		
 		int n = Integer.parseInt(br.readLine());
-		int half = n / 2;
-		
-		BigInteger bi = new BigInteger("1");
-		for(int i = n; i > half; i--) {
-			bi = bi.multiply(new BigInteger(String.valueOf(i)));
-		}
-		
-		int div = 2 << (half-1);
-		bi = bi.divide(new BigInteger(String.valueOf(div)));
-		
-		System.out.println(bi);
+        long result = 1;
+
+        for (int i = n - 1; i > 1; i -= 2) {
+            result *= i;
+        }
+
+        System.out.println(result);
 	}
 }
