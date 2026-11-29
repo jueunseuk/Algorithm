@@ -2,7 +2,6 @@ import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.StringTokenizer;
 
 public class Main {
 
@@ -13,7 +12,6 @@ public class Main {
 		
 		Map<String, Integer> map = new HashMap<>();
 		
-		StringTokenizer st;
 		for(int i = 0; i < n; i++) {
 			String str = br.readLine();
 			map.put(str, map.getOrDefault(str, 0)+1);
